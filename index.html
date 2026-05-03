@@ -207,5 +207,15 @@
     </footer>
 
     <script src="script.js"></script>
+
+    <!-- Interactive Pingu -->
+    <div id="pingu-container" class="fixed z-50 pointer-events-none w-24 h-24 hidden md:block" style="left: -100px; top: 50%;">
+        <div id="pingu-bubble" class="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 bg-white text-dark text-sm font-bold py-2 px-4 rounded-2xl shadow-xl opacity-0 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
+            Noot noot!
+            <div class="absolute top-full left-1/2 transform -translate-x-1/2 border-8 border-transparent border-t-white"></div>
+        </div>
+        <img src="pingu.png" alt="Pingu" id="pingu-img" class="w-full h-full object-contain mix-blend-multiply pointer-events-auto cursor-pointer drop-shadow-md hover:scale-110 transition-transform duration-200" style="filter: drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1));">
+    </div>
+
 </body>
 </html>
